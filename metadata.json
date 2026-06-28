@@ -1,0 +1,8 @@
+{
+  "name": "ReckonIQ",
+  "description": "AI-powered Financial Reconciliation Web Application with multi-marketplace support, automated column mapping, variance detection, and mismatch explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
